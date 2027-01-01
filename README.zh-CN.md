@@ -9,7 +9,6 @@ https://github.com/user-attachments/assets/38176ce9-cb03-479c-8e5f-93bd9155f242
 ## 目录
 
 - **[中英文训练看板](https://motphys.github.io/dm_control_suite_mxlab/?lang=zh)**
-- [观看 44 秒演示](https://github.com/Motphys/dm_control_suite_mxlab/issues/1)
 - [训练效果](#训练效果)
   - [查看全部实测结果](docs/training.md#最终结果)
 - [快速开始](#快速开始)

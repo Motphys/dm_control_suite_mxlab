@@ -9,7 +9,6 @@ https://github.com/user-attachments/assets/38176ce9-cb03-479c-8e5f-93bd9155f242
 ## Contents
 
 - **[Training dashboard](https://motphys.github.io/dm_control_suite_mxlab/?lang=en)**
-- [Watch the 44-second demo](https://github.com/Motphys/dm_control_suite_mxlab/issues/1)
 - [Training results](#training-results)
   - [Full results (中文)](docs/training.md#最终结果)
 - [Quick start](#quick-start)
