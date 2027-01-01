@@ -2,9 +2,34 @@
 
 import argparse
 import json
+import platform
+import re
 import subprocess
 import time
 from pathlib import Path
+
+
+def training_hardware(run: Path) -> dict[str, str]:
+    """Record processor models on the training machine, after the timed interval."""
+    cpu = platform.processor()
+    cpuinfo = Path("/proc/cpuinfo")
+    if cpuinfo.is_file():
+        match = re.search(r"^model name\s*:\s*(.+)$", cpuinfo.read_text(), re.MULTILINE)
+        if match:
+            cpu = re.sub(r" \d+-Core Processor$", "", match[1].strip())
+    hardware = {"cpu": cpu} if cpu else {}
+
+    # Use the devices APPO actually selected, respecting CUDA_VISIBLE_DEVICES.
+    log = run / "logs/learner.log"
+    if log.is_file():
+        with log.open() as lines:
+            execution = next((line for line in lines if "APPO execution " in line), "")
+        devices = re.findall(r"(?:learner|collector)=(cuda:\d+)", execution)
+        if devices:
+            import torch
+
+            hardware["gpu"] = " + ".join(torch.cuda.get_device_name(d) for d in dict.fromkeys(devices))
+    return hardware
 
 
 def save_timing(run: Path, start: float, elapsed: float) -> None:
@@ -15,7 +40,7 @@ def save_timing(run: Path, start: float, elapsed: float) -> None:
     }
     if not all(0 <= seconds <= elapsed for seconds in checkpoints.values()):
         raise ValueError("Checkpoint timestamps are outside the training process lifetime")
-    timing = {"start": start, "elapsed": elapsed, "checkpoints": checkpoints}
+    timing = {"start": start, "elapsed": elapsed, "checkpoints": checkpoints, "hardware": training_hardware(run)}
     (run / "timing.json").write_text(json.dumps(timing, indent=2) + "\n")
 
 

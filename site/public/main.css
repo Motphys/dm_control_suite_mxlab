@@ -139,6 +139,12 @@ dt,
   font-size: 13px;
   font-weight: 600;
 }
+#github {
+  display: grid;
+  place-items: center;
+  flex: 0 0 36px;
+  padding: 0;
+}
 select,
 .outlined,
 .search {
@@ -412,6 +418,18 @@ h1 {
   padding-left: 16px;
   margin-left: 16px;
   border-left: 1px solid var(--line);
+}
+.hardware {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.hardware b {
+  margin-right: 6px;
+  color: var(--ink);
 }
 #task {
   font-size: 15px;
@@ -767,6 +785,7 @@ figcaption span svg {
   min-width: 0;
 }
 header {
+  container-type: inline-size;
   border-bottom: 1px solid var(--line);
   position: sticky;
   top: 0;
@@ -942,6 +961,12 @@ header {
     padding-block: 10px;
   }
 }
+@container (max-width: 940px) {
+  header .bar:has(#jump:not([hidden])) .crumb,
+  #jump-label {
+    display: none;
+  }
+}
 @media (max-width: 680px) {
   header:has(#crumb-name:not([hidden])) .bar > b:first-of-type,
   #crumb-name::before {
@@ -955,9 +980,6 @@ header {
   }
   #content [tabindex="-1"] {
     scroll-margin-top: 73px;
-  }
-  #jump-label {
-    display: none;
   }
   #jump,
   #share {
