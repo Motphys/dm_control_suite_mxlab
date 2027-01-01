@@ -1,0 +1,18 @@
+# @package _global_
+defaults:
+  - /dmcontrol@_global_: appo
+  - _self_
+task:
+  env: dm-lqr-6-2
+logging:
+  interval: 10
+checkpoint:
+  interval: 80
+algo:
+  max_iterations: 400
+  actor:
+    normalize_observations: false
+    hidden_dims: []
+    init_noise_std: 0.25
+  critic:
+    hidden_dims: [128, 128]

@@ -1,0 +1,11 @@
+# @package _global_
+defaults:
+  - /algo_base@algo: motrix.appo
+  - _self_
+task:
+  rllib: motrix
+  algo: appo
+  train_backend: null
+num_envs: 2048
+play_num_envs: 16
+seed: 42

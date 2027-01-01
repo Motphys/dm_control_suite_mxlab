@@ -1,0 +1,21 @@
+# @package _global_
+defaults:
+  - /dmcontrol@_global_: appo
+  - _self_
+task:
+  env: point_mass
+logging:
+  interval: 10
+checkpoint:
+  interval: 80
+algo:
+  max_iterations: 400
+  actor:
+    hidden_dims: [128, 128]
+    normalize_observations: false
+    init_noise_std: 0.25
+  critic:
+    hidden_dims: [128, 128]
+    normalize_observations: false
+  algorithm:
+    gamma: 0.90

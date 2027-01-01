@@ -1,0 +1,12 @@
+# @package _global_
+defaults:
+  - /dmcontrol@_global_: appo
+  - _self_
+task:
+  env: dm-cheetah
+logging:
+  interval: 25
+checkpoint:
+  interval: 200
+algo:
+  max_iterations: 1000

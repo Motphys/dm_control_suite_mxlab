@@ -1,0 +1,15 @@
+.venv/
+.venv-site/
+*.service
+/scripts/serve.py
+/site/scripts/serve.py
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+runs/
+outputs/
+_site/

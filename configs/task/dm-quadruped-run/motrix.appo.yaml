@@ -1,0 +1,21 @@
+# @package _global_
+defaults:
+  - /dmcontrol@_global_: appo
+  - _self_
+task:
+  env: dm-quadruped-run
+num_envs: 1024
+logging:
+  interval: 25
+checkpoint:
+  interval: 100
+algo:
+  max_iterations: 800
+  actor:
+    hidden_dims: [128, 128]
+    init_noise_std: 0.25
+    std_range: [0.03, 0.35]
+  critic:
+    hidden_dims: [128, 128]
+  algorithm:
+    entropy_coef: 0.0

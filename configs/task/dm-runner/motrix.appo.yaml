@@ -1,0 +1,14 @@
+# @package _global_
+defaults:
+  - /dmcontrol@_global_: appo
+  - _self_
+task:
+  env: dm-runner
+logging:
+  interval: 25
+checkpoint:
+  interval: 250
+algo:
+  max_iterations: 2500
+  algorithm:
+    gamma: 0.992

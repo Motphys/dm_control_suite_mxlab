@@ -1,0 +1,13 @@
+DM Control for MotrixLab
+
+Task code, models, shared assets, training recipes and tests adapted from
+MotrixLab, Copyright Motphys Technology Co., Ltd. 2025, 2026.
+https://github.com/Motphys/MotrixLab/tree/e056bd3b0d1730bd0ddae70947ac4351824bc2ad
+Changes include Manager-based environments, reset sampling, standalone
+registration, APPO training recipes and tests.
+
+The control tasks are based on DeepMind Control Suite (dm_control).
+https://github.com/google-deepmind/dm_control/tree/main/dm_control/suite
+
+The dashboard mark (site/public/mark.svg) adapts the Motphys logo from
+https://www.motphys.com/icon.svg

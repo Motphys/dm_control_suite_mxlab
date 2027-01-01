@@ -1,0 +1,51 @@
+[build-system]
+requires = ["uv_build>=0.11.23,<0.12"]
+build-backend = "uv_build"
+
+[project]
+name = "dmcontrol-mxlab"
+version = "0.1.0"
+description = "DeepMind Control Suite tasks for MotrixLab and MotrixSim"
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+dependencies = [
+    "motrixlab===0.6.0",
+    "motrix-env-core===0.6.0",
+    "motrix-rl-appo===0.6.0",
+    "pyyaml===6.0.5",
+    "gymnasium===1.1.1",
+    "numpy>=1.26",
+    "torch==2.12.0",
+    # TorchInductor uses setuptools to build native kernels.
+    "setuptools===80.9.0",
+    "tensorboard===2.20.0",
+]
+
+[project.entry-points."motrix_env_core.envs"]
+dmcontrol = "dmcontrol_mxlab:register"
+
+[dependency-groups]
+dev = ["pytest>=8.3,<9", "ruff>=0.15,<0.16"]
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu130", marker = "sys_platform == 'linux' or sys_platform == 'win32'" }
+
+[tool.uv.build-backend]
+source-include = ["configs/**/*.yaml", "tests/**/*.py"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["integration: runs the MotrixSim backend"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B"]

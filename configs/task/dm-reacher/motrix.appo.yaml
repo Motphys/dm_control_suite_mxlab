@@ -1,0 +1,12 @@
+# @package _global_
+defaults:
+  - /dmcontrol@_global_: appo
+  - _self_
+task:
+  env: dm-reacher
+logging:
+  interval: 10
+checkpoint:
+  interval: 80
+algo:
+  max_iterations: 400
