@@ -788,6 +788,18 @@ function listRuns() {
     button.setAttribute("aria-pressed", button.value === category);
 }
 
+function showHardware(id, runs) {
+  const row = el(id);
+  row.replaceChildren();
+  for (const key of ["cpu", "gpu"]) {
+    const model = runs[0]?.hardware?.[key];
+    const common = runs.every((run) => run.hardware?.[key] === model);
+    const item = make("span");
+    item.append(make("b", key.toUpperCase()), common ? model || t("未记录") : t("因任务而异"));
+    row.append(item);
+  }
+}
+
 function showCatalog(refreshing) {
   if (task) video.pause();
   task = best = null;
@@ -800,6 +812,7 @@ function showCatalog(refreshing) {
   catalog.hidden = false;
   el("home").setAttribute("aria-current", "page");
   const runs = data.results;
+  showHardware("catalog-hardware", runs);
   const timing = runs.map((r) => t(r.simulation).split(" · ").slice(0, 2));
   const common = new Set(timing.map((pair) => pair.join(" · "))).size === 1 ? timing[0] : [];
   el("catalog-info").replaceChildren(...["APPO", ...common].map((s) => make("span", s)));
@@ -983,6 +996,7 @@ function show(id) {
   text("name", t(task.name));
   text("task", task.id);
   text("description", t(task.description));
+  showHardware("task-hardware", [task]);
   const status = el("status");
   status.classList.toggle("passed", task.passed);
   status.textContent = t(task.status);

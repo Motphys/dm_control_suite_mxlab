@@ -169,7 +169,8 @@ def training_data(run: Path, rows: list[dict]) -> dict:
             raise ValueError(f"Scalar timestamps for {tag} outside the training run")
         curves[name] = points
     curves["score"] = [[e["iteration"], quality(e), e["wall_seconds"]] for e in rows]
-    return {"run_seconds": timing["elapsed"], "curves": curves}
+    hardware = {k: v for k, v in timing.get("hardware", {}).items() if k in ("cpu", "gpu")}
+    return {"hardware": hardware, "run_seconds": timing["elapsed"], "curves": curves}
 
 
 def publish(run: Path, repeat: Path | None, seed: int, poster_time: float, comparison: str = "") -> None:
@@ -201,6 +202,8 @@ def publish(run: Path, repeat: Path | None, seed: int, poster_time: float, compa
         previous_best = max(map(quality, previous["evaluations"]))
         # Re-evaluating the published run on unseen initial conditions can lower its score.
         same_run = previous["run_id"] == run.name
+        if same_run and not training["hardware"]:
+            training["hardware"] = previous.get("hardware", {})
         if not same_run and (passed, quality(best)) < (previous["passed"], previous_best):
             raise ValueError("This result would replace a stronger published run")
     entry = {

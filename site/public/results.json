@@ -592,6 +592,10 @@
           "wall_seconds": 508.2929677963257
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 509.82986543979496,
       "curves": {
         "return": [
@@ -3535,6 +3539,10 @@
           "wall_seconds": 492.6588189601898
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 494.19034920819104,
       "curves": {
         "return": [
@@ -6386,6 +6394,10 @@
           "wall_seconds": 177.40754771232605
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 178.95646374486387,
       "curves": {
         "return": [
@@ -7979,6 +7991,10 @@
           "wall_seconds": 667.0822854042053
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 668.6325124241412,
       "curves": {
         "return": [
@@ -12185,6 +12201,10 @@
           "wall_seconds": 174.73464822769165
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 176.1986286798492,
       "curves": {
         "return": [
@@ -13615,6 +13635,10 @@
           "wall_seconds": 87.16983413696289
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 88.75422146124765,
       "curves": {
         "return": [
@@ -14557,6 +14581,10 @@
           "wall_seconds": 79.10368227958679
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 80.59873240906745,
       "curves": {
         "return": [
@@ -15968,6 +15996,10 @@
           "wall_seconds": 657.2109794616699
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 658.6393475509249,
       "curves": {
         "return": [
@@ -20384,6 +20416,10 @@
           "wall_seconds": 323.6271438598633
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 325.1827360219322,
       "curves": {
         "return": [
@@ -22405,6 +22441,10 @@
           "wall_seconds": 285.10149002075195
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 286.55678777582943,
       "curves": {
         "return": [
@@ -24307,6 +24347,10 @@
           "wall_seconds": 286.47662568092346
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 287.8541091750376,
       "curves": {
         "return": [
@@ -27275,6 +27319,10 @@
           "wall_seconds": 230.7708637714386
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 232.1193071543239,
       "curves": {
         "return": [
@@ -29504,6 +29552,10 @@
           "wall_seconds": 88.73114204406738
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 90.05943522695452,
       "curves": {
         "return": [
@@ -30339,6 +30391,10 @@
           "wall_seconds": 112.1993408203125
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 113.54618637496606,
       "curves": {
         "return": [
@@ -31229,6 +31285,10 @@
           "wall_seconds": 98.19846630096436
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 99.56502794474363,
       "curves": {
         "return": [
@@ -32121,6 +32181,10 @@
           "wall_seconds": 37.20240664482117
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 38.59196541691199,
       "curves": {
         "return": [
@@ -33013,6 +33077,10 @@
           "wall_seconds": 33.307494163513184
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 34.65064015239477,
       "curves": {
         "return": [
@@ -33878,6 +33946,10 @@
           "wall_seconds": 35.36409521102905
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 36.69713457999751,
       "curves": {
         "return": [
@@ -34705,6 +34777,10 @@
           "wall_seconds": 41.25641202926636
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 42.74097436480224,
       "curves": {
         "return": [
@@ -35561,6 +35637,10 @@
           "wall_seconds": 111.47190260887146
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 112.85332666523755,
       "curves": {
         "return": [
@@ -36589,6 +36669,10 @@
           "wall_seconds": 249.71334862709045
         }
       ],
+      "hardware": {
+        "cpu": "AMD Ryzen 9 9950X",
+        "gpu": "NVIDIA GeForce RTX 5090"
+      },
       "run_seconds": 251.2424396229908,
       "curves": {
         "return": [
