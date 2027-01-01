@@ -4,7 +4,7 @@
 
 Train a biped to walk, a hopper to jump, or a robotic arm to move a ball. Explore **21 tasks from the DeepMind Control Suite**, each with a training configuration, learning curves, and a policy replay.
 
-https://github.com/user-attachments/assets/38176ce9-cb03-479c-8e5f-93bd9155f242
+https://github.com/user-attachments/assets/cd300fc6-4528-413f-946a-197fced64f3c
 
 ## Contents
 

@@ -4,7 +4,7 @@
 
 **21 个 DeepMind Control Suite 任务**，从双足行走、单腿跳跃到机械臂搬球和四足脱困。每个任务都提供训练配置、学习曲线和策略回放。
 
-https://github.com/user-attachments/assets/38176ce9-cb03-479c-8e5f-93bd9155f242
+https://github.com/user-attachments/assets/cd300fc6-4528-413f-946a-197fced64f3c
 
 ## 目录
 
